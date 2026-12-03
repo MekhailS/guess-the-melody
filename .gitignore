@@ -1,0 +1,9 @@
+node_modules
+dist
+data/*
+!data/lobby.yaml
+!data/packs/
+data/packs/*
+!data/packs/demo.yaml
+drafts/*.yaml
+.DS_Store

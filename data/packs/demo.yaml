@@ -1,0 +1,191 @@
+# Demo pack: a pool of themes, split into rounds when the game starts. Timings are approximate — fine-tune them in the editor (/editor).
+title: Demo Night
+themes:
+  - name: Billion Views
+    description: Name the song
+    songs:
+      - points: 100
+        answer: Despacito
+        title: Luis Fonsi — Despacito ft. Daddy Yankee
+        youtube: https://www.youtube.com/watch?v=kJQP7kiw5Fk
+        clip_start: "0:00"
+        clip_end: "0:25"
+        reveal_start: "1:22"
+      - points: 200
+        answer: Gangnam Style
+        title: PSY — Gangnam Style
+        youtube: https://www.youtube.com/watch?v=9bZkp7q19f0
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "1:05"
+      - points: 300
+        answer: Shape of You
+        title: Ed Sheeran — Shape of You
+        youtube: https://www.youtube.com/watch?v=JGwWNGJdvx8
+        clip_start: "0:00"
+        clip_end: "0:15"
+        reveal_start: "0:18"
+      - points: 400
+        answer: See You Again
+        title: Wiz Khalifa — See You Again ft. Charlie Puth
+        youtube: https://www.youtube.com/watch?v=RgKAFK5djSk
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "1:01"
+  - name: Rock Classics
+    description: Name the band
+    songs:
+      - points: 100
+        answer: Survivor
+        title: Survivor — Eye of the Tiger
+        youtube: https://www.youtube.com/watch?v=btPJPFnesV4
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "1:20"
+      - points: 200
+        answer: Nirvana
+        title: Nirvana — Smells Like Teen Spirit
+        youtube: https://www.youtube.com/watch?v=hTWKbfoikeg
+        clip_start: "0:00"
+        clip_end: "0:25"
+        reveal_start: "0:56"
+      - points: 300
+        answer: Guns N' Roses
+        title: Guns N' Roses — Sweet Child O' Mine
+        youtube: https://www.youtube.com/watch?v=1w7OgIMMRc4
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "0:27"
+        note: Accept “Guns and Roses” in any form
+      - points: 400
+        answer: AC/DC
+        title: AC/DC — Thunderstruck
+        youtube: https://www.youtube.com/watch?v=v2AC41dglnM
+        clip_start: "0:00"
+        clip_end: "0:25"
+        reveal_start: "0:41"
+  - name: Dance Floor
+    description: Name the artist
+    songs:
+      - points: 100
+        answer: Shakira
+        title: Shakira — Waka Waka (This Time for Africa)
+        youtube: https://www.youtube.com/watch?v=pRpeEdMmmQ0
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "2:08"
+      - points: 200
+        answer: Mark Ronson & Bruno Mars
+        title: Mark Ronson — Uptown Funk ft. Bruno Mars
+        youtube: https://www.youtube.com/watch?v=OPf0YbXqDm0
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "0:19"
+        note: Either name is enough
+      - points: 300
+        answer: Katy Perry
+        title: Katy Perry — Roar
+        youtube: https://www.youtube.com/watch?v=CevxZvSJLk8
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "3:09"
+      - points: 400
+        answer: OneRepublic
+        title: OneRepublic — Counting Stars
+        youtube: https://www.youtube.com/watch?v=hT_nvWreIhg
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "0:20"
+  - name: Internet Legends
+    description: Name the song
+    songs:
+      - points: 100
+        answer: Never Gonna Give You Up
+        title: Rick Astley — Never Gonna Give You Up
+        youtube: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+        clip_start: "0:00"
+        clip_end: "0:18"
+        reveal_start: "0:40"
+      - points: 200
+        answer: Sandstorm
+        title: Darude — Sandstorm
+        youtube: https://www.youtube.com/watch?v=y6120QOlsfU
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "3:03"
+      - points: 300
+        answer: Barbie Girl
+        title: Aqua — Barbie Girl
+        youtube: https://www.youtube.com/watch?v=ZyhrYis509A
+        clip_start: "0:00"
+        clip_end: "0:15"
+        reveal_start: "0:13"
+      - points: 400
+        answer: Mr. Brightside
+        title: The Killers — Mr. Brightside
+        youtube: https://www.youtube.com/watch?v=gGdGFtwCNBE
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "1:03"
+  - name: Pop Stars
+    description: Name the artist
+    songs:
+      - points: 100
+        answer: Adele
+        title: Adele — Hello
+        youtube: https://www.youtube.com/watch?v=YQHsXMglC9A
+        clip_start: "0:00"
+        clip_end: "0:25"
+        reveal_start: "2:20"
+      - points: 200
+        answer: Carly Rae Jepsen
+        title: Carly Rae Jepsen — Call Me Maybe
+        youtube: https://www.youtube.com/watch?v=fWNaR-rxAic
+        clip_start: "0:00"
+        clip_end: "0:15"
+        reveal_start: "0:23"
+      - points: 300
+        answer: Maroon 5
+        title: Maroon 5 — Sugar
+        youtube: https://www.youtube.com/watch?v=09R8_2nJtjg
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "1:09"
+      - points: 400
+        answer: Alan Walker
+        title: Alan Walker — Faded
+        youtube: https://www.youtube.com/watch?v=60ItHLz5WEA
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "0:52"
+  - name: Legends
+    description: Name the song
+    songs:
+      - points: 100
+        answer: Billie Jean
+        title: Michael Jackson — Billie Jean
+        youtube: https://www.youtube.com/watch?v=Zi_XLOBDo_Y
+        clip_start: "0:00"
+        clip_end: "0:25"
+        reveal_start: "1:23"
+      - points: 200
+        answer: Bohemian Rhapsody
+        title: Queen — Bohemian Rhapsody
+        youtube: https://www.youtube.com/watch?v=fJ9rUzIMcZQ
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "3:08"
+      - points: 300
+        answer: Rolling in the Deep
+        title: Adele — Rolling in the Deep
+        youtube: https://www.youtube.com/watch?v=rYEDA3JcQqw
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "0:56"
+      - points: 400
+        answer: Numb
+        title: Linkin Park — Numb
+        youtube: https://www.youtube.com/watch?v=kXYiU_JCYtU
+        clip_start: "0:00"
+        clip_end: "0:20"
+        reveal_start: "0:50"

@@ -1,0 +1,308 @@
+# Background music on the audience screen while the host sets up the game.
+# 15-second excerpts crossfade into each other; songs that are in the loaded pack are skipped.
+# `start` is where the excerpt begins (the "Most replayed" peak). Run `npm run prepare-lobby-music`
+# after adding tracks: it fills missing starts and drops videos YouTube won't embed.
+tracks:
+  - title: t.A.T.u. - All The Things She Said (Official Music Video)
+    youtube: https://www.youtube.com/watch?v=8mGBaXPlri8
+    start: 1:21
+  - title: Coldplay - Adventure Of A Lifetime (Official Video)
+    youtube: https://www.youtube.com/watch?v=QtXby3twMmI
+    start: 1:54
+  - title: What A Life (From the Motion Picture "Another Round")
+    youtube: https://www.youtube.com/watch?v=W5yUmmgYCa0
+    start: 1:10
+  - title: Dmitri Shostakovich - Waltz No. 2
+    youtube: https://www.youtube.com/watch?v=mmCnQDUSO4I
+    start: 0:41
+  - title: Whitney Houston - I Will Always Love You Instrumental
+    youtube: https://www.youtube.com/watch?v=jHw_gZKxUBI
+    start: 2:23
+  - title: Breakfast at Tiffany's (3/9) Movie CLIP - Moon River (1961) HD
+    youtube: https://www.youtube.com/watch?v=uirBWk-qd9A
+    start: 1:05
+  - title: The Cranberries - Zombie (Instrumental)
+    youtube: https://www.youtube.com/watch?v=IAFIPFcxdgE
+  - title: Ava Max - Kings & Queens [Official Music Video]
+    youtube: https://www.youtube.com/watch?v=jH1RNk8954Q
+    start: 0:43
+  - title: Mockingbird (Instrumental)
+    youtube: https://www.youtube.com/watch?v=sbCe_L_hXi0
+    start: 0:20
+  - title: "''Whiplash'' Ending - Andrew Neiman's Amazing Drum Solo - Best Movie Ending Ever"
+    youtube: https://www.youtube.com/watch?v=3jzWk00x51A
+  - title: Ed Sheeran - Galway Girl [Instrumental]
+    youtube: https://www.youtube.com/watch?v=lQeRVtKhJ7k
+  - title: Sabaton - The Red Baron
+    youtube: https://www.youtube.com/watch?v=io14H6fqnv4
+    start: 1:22
+  - title: Rammstein - Links 2 3 4 (Official Video)
+    youtube: https://www.youtube.com/watch?v=Ph-CA_tu5KA
+    start: 2:35
+  - title: Eurythmics - Sweet Dreams Instrumental
+    youtube: https://www.youtube.com/watch?v=WyLvc0-s_0Q
+    start: 4:06
+  - title: Kaiser Chiefs - Ruby (Official Video)
+    youtube: https://www.youtube.com/watch?v=qObzgUfCl28
+    start: 0:50
+  - title: Coldplay - Viva la Vida [Official Instrumental]
+    youtube: https://www.youtube.com/watch?v=xTZCwbfFWrg
+    start: 3:16
+  - title: "Музыка из м\\ф Анастасия: Вальс Анастасии (Однажды в декабре) МИНУС"
+    youtube: https://www.youtube.com/watch?v=dOHLyb_A_t8
+  - title: Nirvana - Heart Shaped Box Original Instrumental High Quality
+    youtube: https://www.youtube.com/watch?v=NMuORjeh9vc
+  - title: Welcome to the Internet - Bo Burnham (from "Inside" -- ALBUM OUT NOW)
+    youtube: https://www.youtube.com/watch?v=k1BneeJTDcU
+    start: 1:21
+  - title: Franz Ferdinand - Take Me Out (Video)
+    youtube: https://www.youtube.com/watch?v=Ijk4j-r7qPA
+    start: 0:16
+  - title: Skrillex & Rick Ross - Purple Lamborghini [Official Video]
+    youtube: https://www.youtube.com/watch?v=ZkqyIoYAXV8
+    start: 1:03
+  - title: Take Me Home, Country Roads - John Denver - Instrumental
+    youtube: https://www.youtube.com/watch?v=ELVMP3QyNHY
+    start: 2:54
+  - title: Men At Work - Who Can It Be Now? (Video Version)
+    youtube: https://www.youtube.com/watch?v=SECVGN4Bsgg
+    start: 0:45
+  - title: Lindemann - Fish On (Instrumental)
+    youtube: https://www.youtube.com/watch?v=N82-8YYbSF4
+  - title: Men In Black Instrumental
+    youtube: https://www.youtube.com/watch?v=fE2tuCHtSEM
+  - title: Lynyrd Skynyrd - Free Bird [Kingsman Church Scene Version]
+    youtube: https://www.youtube.com/watch?v=X2ssbn1Cjbo
+  - title: Måneskin - THE DRIVER
+    youtube: https://www.youtube.com/watch?v=vIEQ7IAeajY
+    start: 0:32
+  - title: Sabaton - Shiroyama (Karaoke)
+    youtube: https://www.youtube.com/watch?v=ngwO26KQPsQ
+  - title: LANA DEL REY - YOUNG AND BEAUTIFUL (MUSIC VIDEO) THE GREAT GATSBY
+    youtube: https://www.youtube.com/watch?v=jiLz9kiycnM
+    start: 1:03
+  - title: You got CAGED
+    youtube: https://www.youtube.com/watch?v=oigAdk69H7o
+    start: 0:46
+  - title: Scarface | Push It to the Limit
+    youtube: https://www.youtube.com/watch?v=Olgn9sXNdl0
+    start: 0:44
+  - title: Madonna - 4 Minutes feat. Justin Timberlake & Timbaland (Official Video) [4K]
+    youtube: https://www.youtube.com/watch?v=aAQZPBwz2CI
+    start: 0:34
+  - title: Billy Joel - Piano Man (Official HD Video)
+    youtube: https://www.youtube.com/watch?v=gxEPV4kolz0
+    start: 0:24
+  - title: The Greatest Showman Cast - The Greatest Show (Official Audio)
+    youtube: https://www.youtube.com/watch?v=NyVYXRD1Ans
+    start: 1:37
+  - title: Kylie Minogue - Can't Get You Out Of My Head (Official Video)
+    youtube: https://www.youtube.com/watch?v=c18441Eh_WE
+    start: 1:22
+  - title: Bohemian Rhapsody (Original Studio Instrumental)
+    youtube: https://www.youtube.com/watch?v=xzPBR5q0Z6I
+  - title: Back to the Future | Marty McFly Plays "Johnny B. Goode" and "Earth Angel"
+    youtube: https://www.youtube.com/watch?v=T_WSXXPQYeY
+    start: 3:06
+  - title: Rammstein - Moskau (Official Lyric Video)
+    youtube: https://www.youtube.com/watch?v=H9qtQO5d8ko
+    start: 1:04
+  - title: Spiderbait - Black Betty (Official Video)
+    youtube: https://www.youtube.com/watch?v=nU1VfYYKMDk
+    start: 0:26
+  - title: Tchaikovsky - Swan Lake (Swan Theme)
+    youtube: https://www.youtube.com/watch?v=9cNQFB0TDfY
+    start: 1:00
+  - title: Cotton Eye Joe (Instrumental)
+    youtube: https://www.youtube.com/watch?v=GvhQMALiBw0
+    start: 0:13
+  - title: Honey Honey (Swedish Version)
+    youtube: https://www.youtube.com/watch?v=QWP7JMvaCN0
+    start: 1:13
+  - title: Bobby Helms - Jingle Bell Rock
+    youtube: https://www.youtube.com/watch?v=nIhs1T7OcZg
+    start: 0:13
+  - title: Meghan Trainor - All About That Bass (Official Instrumental)
+    youtube: https://www.youtube.com/watch?v=vH36ubkIzWM
+    start: 2:27
+  - title: John Newman - Love Me Again (Instrumental)
+    youtube: https://www.youtube.com/watch?v=LOoxvhsC2_8
+  - title: Stromae - carmen (Official Video)
+    youtube: https://www.youtube.com/watch?v=UKftOH54iNU
+    start: 0:14
+  - title: MIKA - Grace Kelly (Original Instrumental)
+    youtube: https://www.youtube.com/watch?v=2UV0vlWuCoc
+  - title: Machine (Instrumental) - Imagine Dragons
+    youtube: https://www.youtube.com/watch?v=O44dr0KTCOw
+  - title: Red Hot Chili Peppers - Californication (Instrumental)
+    youtube: https://www.youtube.com/watch?v=jYhL1o59prM
+    start: 2:49
+  - title: Toto - Africa (Instrumental) *High Quality*
+    youtube: https://www.youtube.com/watch?v=eOwxT1qdg1U
+    start: 3:21
+  - title: Ricky Martin - Livin' La Vida Loca (Official Video)
+    youtube: https://www.youtube.com/watch?v=p47fEXGabaY
+    start: 0:48
+  - title: The Beatles - Yellow Submarine (Original Instrumental)
+    youtube: https://www.youtube.com/watch?v=KhJzUWDXIAQ
+  - title: Dune - Complete Score - Sardaukar Chant - Hans Zimmer
+    youtube: https://www.youtube.com/watch?v=eoOfK6x5s1U
+    start: 0:59
+  - title: Robbie Williams - Rock DJ
+    youtube: https://www.youtube.com/watch?v=BnO3nijfYmU
+    start: 2:47
+  - title: Elvis Presley Viva Las Vegas Official Instrumental.
+    youtube: https://www.youtube.com/watch?v=LfiUjD36Q-c
+  - title: Snoop Dogg - Smoke Weed Everyday ( Instrumental )
+    youtube: https://www.youtube.com/watch?v=_ewRbeJHrv4
+  - title: Kratos falling for 10 hours
+    youtube: https://www.youtube.com/watch?v=LYmWO4vvYHg
+    start: 7:05:57
+  - title: https://youtu.be/AWGI8D-nwZY?si=Eo2LzZyj4HIP82fh&t=62
+    youtube: https://www.youtube.com/watch?v=AWGI8D-nwZY
+  - title: Justin Hurwitz - Someone In The Crowd (Instrumental)
+    youtube: https://www.youtube.com/watch?v=gZHsJ90nW4I
+  - title: Blur - Song 2 (Official Music Video)
+    youtube: https://www.youtube.com/watch?v=SSbBvKaM6sk
+    start: 0:13
+  - title: BONEY M - Ma Baker (Instrumental)
+    youtube: https://www.youtube.com/watch?v=soz6s9tBfxA
+  - title: AC DC - Shoot To Thrill
+    youtube: https://www.youtube.com/watch?v=LIzPbnIp2QM
+  - title: Lady Gaga - Bloody Mary (Official Audio)
+    youtube: https://www.youtube.com/watch?v=VFwmKL5OL-Q
+    start: 3:25
+  - title: Halo Theme Song Original
+    youtube: https://www.youtube.com/watch?v=0jXTBAGv9ZQ
+  - title: Boney M. - Daddy Cool (Sopot Festival 1979)
+    youtube: https://www.youtube.com/watch?v=FYGTT7YhywA
+    start: 0:36
+  - title: Bonnie Tyler - Holding Out for a Hero (Official Lyric Video)
+    youtube: https://www.youtube.com/watch?v=CPK2HwYzjkA
+    start: 0:53
+  - title: The Clash - London Calling (Official Video)
+    youtube: https://www.youtube.com/watch?v=EfK-WX2pa8c
+    start: 0:21
+  - title: Eiffel 65 - Blue (Da Ba Dee) (Instrumental Original)
+    youtube: https://www.youtube.com/watch?v=BcCwXwj14VI
+  - title: Arctic Monkeys - I Wanna Be Yours (Instrumental)
+    youtube: https://www.youtube.com/watch?v=xtsWsebfEtw
+    start: 2:23
+  - title: "Metallica: Enter Sandman (Official Music Video)"
+    youtube: https://www.youtube.com/watch?v=CD-E-LDc384
+    start: 0:53
+  - title: Grieg - In the Hall of the Mountain King
+    youtube: https://www.youtube.com/watch?v=kLp_Hh6DKWc
+  - title: Bober Kurwa Song (Love You like a Love) [TIKTOK]
+    youtube: https://www.youtube.com/watch?v=xdfM0NLHPV0
+  - title: Wham! - Last Christmas (Official Video)
+    youtube: https://www.youtube.com/watch?v=E8gmARGvPlI
+    start: 0:19
+  - title: Sting - Shape of My Heart (Official Music Video)
+    youtube: https://www.youtube.com/watch?v=NlwIDxCjL-8
+    start: 0:28
+  - title: Kiss - I Was Made For Lovin' You
+    youtube: https://www.youtube.com/watch?v=ZhIsAZO5gl0
+    start: 1:02
+  - title: "#SELFIE (Instrumental Mix)"
+    youtube: https://www.youtube.com/watch?v=_LGxccCnRYo
+    start: 2:21
+  - title: Maroon 5 - Moves Like Jagger ft. Christina Aguilera (Official Music Video)
+    youtube: https://www.youtube.com/watch?v=iEPTlhBmwRg
+    start: 1:43
+  - title: Katy Perry California Gurls Instrumental Original Album Version Official
+    youtube: https://www.youtube.com/watch?v=NZwmQT4O-2k
+    start: 3:18
+  - title: Childish Gambino - This Is America (Official Video)
+    youtube: https://www.youtube.com/watch?v=VYOjWnS4cMY
+    start: 0:48
+  - title: Bad Boys Blue - You're A Woman
+    youtube: https://www.youtube.com/watch?v=5dkpk1gmaDc
+    start: 1:03
+  - title: Green Day - Boulevard of Broken Dreams (Lyrics)
+    youtube: https://www.youtube.com/watch?v=51XzW98wEDg
+    start: 0:18
+  - title: nsync-Bye Bye Bye (Instrumental)
+    youtube: https://www.youtube.com/watch?v=3tSGgY6X6v0
+  - title: Coolio - Gangsta's Paradise (feat. L.V.) [Official Music Video]
+    youtube: https://www.youtube.com/watch?v=fPO76Jlnz6c
+    start: 0:59
+  - title: Bastille - Pompeii (Official Music Video)
+    youtube: https://www.youtube.com/watch?v=F90Cw4l-8NY
+    start: 1:00
+  - title: Rammstein - Rosenrot (Official Video)
+    youtube: https://www.youtube.com/watch?v=af59U2BRRAU
+    start: 0:38
+  - title: all of a sudden, everything becomes alright...
+    youtube: https://www.youtube.com/watch?v=ANkxRGvl1VY
+    start: 1:11:45
+  - title: Oh, Pretty Woman - Красотка
+    youtube: https://www.youtube.com/watch?v=19uSKXoHjqw
+  - title: Maroon 5 - Sugar (Official Music Video)
+    youtube: https://www.youtube.com/watch?v=09R8_2nJtjg
+    start: 1:09
+  - title: Rocky III • Eye of the Tiger • Survivor
+    youtube: https://www.youtube.com/watch?v=ob8TNqQw2hY
+    start: 1:25
+  - title: Titanic - My heart will go on (Instrumental) [HQ]
+    youtube: https://www.youtube.com/watch?v=45fBVrnAmEc
+    start: 2:15
+  - title: Lady Gaga - Poker Face (Official Music Video)
+    youtube: https://www.youtube.com/watch?v=bESGLojNYSo
+    start: 0:57
+  - title: Modern Talking - Brother Louie (Official Video)
+    youtube: https://www.youtube.com/watch?v=Lp2qcCrdBLA
+    start: 0:53
+  - title: I'm Just Ken - Ryan Gosling (Barbie) (Instrumental)
+    youtube: https://www.youtube.com/watch?v=qQWT4zYjHE4
+  - title: Theme From New York, New York (2008 Remastered)
+    youtube: https://www.youtube.com/watch?v=le1QF3uoQNg
+    start: 0:13
+  - title: https://www.youtube.com/watch?v=O4irXQhgMqg
+    youtube: https://www.youtube.com/watch?v=O4irXQhgMqg
+    start: 0:15
+  - title: Ylvis -The Fox (What Does The Fox Say?) Original Instrumental Version
+    youtube: https://www.youtube.com/watch?v=oBhqnJVm_Zc
+  - title: Rihanna - Diamonds (Instrumental)
+    youtube: https://www.youtube.com/watch?v=d9rg_Ph5ems
+  - title: ABBA - Dancing Queen (Official Music Video)
+    youtube: https://www.youtube.com/watch?v=xFrGuyw1V8s
+    start: 0:20
+  - title: Rammstein - Deutschland (Official Video)
+    youtube: https://www.youtube.com/watch?v=NeQM1c-XCDc
+    start: 3:53
+  - title: ABBA - Happy New Year (Video)
+    youtube: https://www.youtube.com/watch?v=3Uo0JAUWijM
+    start: 0:45
+  - title: Ed Sheeran - Shape of You (Official Music Video)
+    youtube: https://www.youtube.com/watch?v=JGwWNGJdvx8
+    start: 0:18
+  - title: Ed Sheeran - Perfect (Original Instrumental)
+    youtube: https://www.youtube.com/watch?v=vn-eo3G8ers
+  - title: Ke$ha - TiK ToK (Official HD Video)
+    youtube: https://www.youtube.com/watch?v=iP6XpLQM2Cs
+    start: 0:40
+  - title: Gorillaz - Clint Eastwood (Official Video)
+    youtube: https://www.youtube.com/watch?v=1V_xRb0x9aw
+    start: 0:24
+  - title: AC/DC - Rock N Roll Train (Official 4K Video)
+    youtube: https://www.youtube.com/watch?v=FrFvNphZ5BQ
+    start: 0:55
+  - title: https://www.youtube.com/watch?v=-35W_FWCT9Q
+    youtube: https://www.youtube.com/watch?v=-35W_FWCT9Q
+    start: 1:08
+  - title: Joost - Europapa (Instrumental)
+    youtube: https://www.youtube.com/watch?v=0CtONxYWFEY
+    start: 2:13
+  - title: Taylor Swift - Blank Space
+    youtube: https://www.youtube.com/watch?v=e-ORhEE9VVg
+    start: 0:43
+  - title: https://www.youtube.com/watch?v=5IpYOF4Hi6Q
+    youtube: https://www.youtube.com/watch?v=5IpYOF4Hi6Q
+  - title: You Never Can Tell
+    youtube: https://www.youtube.com/watch?v=55_9o8LoWiw
+    start: 0:13
+  - title: Lady Gaga - Paparazzi (Audio)
+    youtube: https://www.youtube.com/watch?v=rSZ50vs9OXs
+  - title: Abba - Waterloo (instrumental)
+    youtube: https://www.youtube.com/watch?v=p1t7w7Fir6E
